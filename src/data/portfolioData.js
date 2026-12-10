@@ -16,6 +16,20 @@ export const portfolioData = {
   ],
   projects: [
     {
+      title: 'Arabic RAG Benchmark',
+      year: '2026',
+      description:
+        'A benchmark that measures where Arabic and bilingual enterprise retrieval breaks, comparing BM25, dense, hybrid and reranked search on real documents and isolating the cost of PDF extraction errors, spelling normalization and cross-lingual questions.',
+      technologies: ['Python', 'PyMuPDF', 'Qdrant', 'Next.js'],
+      accent: 'violet',
+      preview: 'retrieval',
+      status: 'In Progress',
+      link: {
+        label: 'GitHub',
+        url: 'https://github.com/MohamedLamineTbal/arabic-rag-benchmark',
+      },
+    },
+    {
       title: 'AI Contract Risk Checker',
       year: '2026',
       description:
