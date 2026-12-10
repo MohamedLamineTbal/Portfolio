@@ -171,7 +171,7 @@ function Projects() {
   const [showAllProjects, setShowAllProjects] = useState(false)
   const visibleProjects = showAllProjects
     ? portfolioData.projects
-    : portfolioData.projects.slice(0, 3)
+    : portfolioData.projects.slice(0, 4)
 
   useGSAP(
     () => {
@@ -270,7 +270,7 @@ function Projects() {
           ))}
         </div>
 
-        {portfolioData.projects.length > 3 && (
+        {portfolioData.projects.length > 4 && (
           <button
             className="more-projects"
             type="button"
