@@ -474,6 +474,10 @@
   --timeline-accent: #60A5FA;
 }
 
+.project-entry--violet {
+  --timeline-accent: var(--accent);
+}
+
 .project-timeline-marker {
   position: relative;
   z-index: 1;
@@ -532,6 +536,11 @@
 .project-card--blue {
   --project-accent: #60A5FA;
   --project-accent-soft: rgba(96, 165, 250, 0.09);
+}
+
+.project-card--violet {
+  --project-accent: var(--accent);
+  --project-accent-soft: rgba(167, 139, 250, 0.09);
 }
 
 .project-number {
@@ -714,7 +723,8 @@
 
 .preview--payment .preview-frame,
 .preview--agent .preview-frame,
-.preview--contract .preview-frame {
+.preview--contract .preview-frame,
+.preview--retrieval .preview-frame {
   inset: 0;
   overflow: visible;
   border: 0;
@@ -725,7 +735,9 @@
 .preview--agent .preview-frame::before,
 .preview--agent .preview-frame::after,
 .preview--contract .preview-frame::before,
-.preview--contract .preview-frame::after {
+.preview--contract .preview-frame::after,
+.preview--retrieval .preview-frame::before,
+.preview--retrieval .preview-frame::after {
   display: none;
 }
 
@@ -820,6 +832,117 @@
 .contract-connector--two {
   bottom: 29%;
   transform: rotate(28deg);
+}
+
+.retrieval-visual {
+  position: absolute;
+  inset: clamp(1.2rem, 2.8vw, 2.2rem);
+}
+
+.retrieval-document {
+  position: absolute;
+  z-index: 2;
+  top: 8%;
+  right: 8%;
+  width: 46%;
+  height: 82%;
+  padding: 3.4rem 0.9rem 1rem;
+  border: 1px solid color-mix(in srgb, var(--project-accent) 58%, transparent);
+  background: color-mix(in srgb, var(--project-accent) 7%, var(--bg-card));
+  box-shadow: -0.8rem 1rem 2rem rgba(6, 8, 22, 0.18);
+}
+
+.retrieval-glyph {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.9rem;
+  color: var(--project-accent);
+  font-size: 1.9rem;
+  line-height: 1;
+}
+
+.retrieval-document span:not(.retrieval-glyph) {
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin-bottom: 0.85rem;
+  margin-left: auto;
+  background: color-mix(in srgb, var(--project-accent) 30%, transparent);
+}
+
+.retrieval-document span:nth-of-type(2) { width: 70%; }
+.retrieval-document span:nth-of-type(5) { width: 54%; }
+
+.retrieval-document .retrieval-flag-line {
+  width: 88%;
+  height: 0.48rem;
+  border-right: 2px solid var(--project-accent);
+  background: color-mix(in srgb, var(--project-accent) 22%, transparent);
+}
+
+.retrieval-query {
+  position: absolute;
+  z-index: 3;
+  top: 8%;
+  left: 6%;
+  display: grid;
+  width: clamp(2.8rem, 5vw, 3.6rem);
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--project-accent) 64%, transparent);
+  border-radius: 50%;
+  color: var(--project-accent);
+  background: color-mix(in srgb, var(--project-accent) 10%, var(--bg-card));
+}
+
+.retrieval-query svg { width: 48%; height: 48%; }
+
+.retrieval-ranks {
+  position: absolute;
+  z-index: 3;
+  bottom: 10%;
+  left: 4%;
+  display: grid;
+  width: 46%;
+  gap: 0.45rem;
+  padding: 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--project-accent) 48%, transparent);
+  background: color-mix(in srgb, var(--project-accent) 9%, var(--bg-card));
+}
+
+.retrieval-ranks span {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.retrieval-ranks b {
+  width: 0.7rem;
+  color: var(--project-accent);
+  font-size: 0.58rem;
+  font-weight: 700;
+}
+
+.retrieval-ranks i {
+  width: var(--rank-width);
+  height: 0.34rem;
+  background: color-mix(in srgb, var(--project-accent) 55%, transparent);
+}
+
+.retrieval-ranks span:first-child i {
+  background: var(--project-accent);
+}
+
+.retrieval-connector {
+  position: absolute;
+  z-index: 1;
+  top: 30%;
+  left: 14%;
+  width: 36%;
+  height: 1px;
+  background: color-mix(in srgb, var(--project-accent) 42%, transparent);
+  transform: rotate(18deg);
+  transform-origin: left center;
 }
 
 .erp-map {

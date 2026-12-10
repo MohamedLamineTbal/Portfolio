@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { useGSAP } from '@gsap/react'
-import { Cog, FileText, Search, ShieldAlert } from 'lucide-react'
+import { Cog, FileText, Languages, Search, ShieldAlert } from 'lucide-react'
 import { portfolioData } from '../data/portfolioData.js'
 import AboutProjects from './AboutProjects.jsx'
 
@@ -9,7 +9,7 @@ function ProjectPreview({ type }) {
   return (
     <div className={`project-preview preview--${type}`} aria-hidden="true">
       <div className="preview-frame">
-        {type !== 'agent' && type !== 'payment' && type !== 'contract' && (
+        {type !== 'agent' && type !== 'payment' && type !== 'contract' && type !== 'retrieval' && (
           <span className="preview-kicker">
             {`SYSTEM / 0${type.length}`}
           </span>
@@ -67,6 +67,30 @@ function ProjectPreview({ type }) {
             </div>
             <i className="contract-connector contract-connector--one" />
             <i className="contract-connector contract-connector--two" />
+          </div>
+        )}
+
+        {type === 'retrieval' && (
+          <div className="retrieval-visual">
+            <div className="retrieval-document" lang="ar" dir="rtl">
+              <span className="retrieval-glyph">ع</span>
+              <span />
+              <span className="retrieval-flag-line" />
+              <span />
+              <span />
+            </div>
+            <div className="retrieval-query">
+              <Languages strokeWidth={1.5} />
+            </div>
+            <div className="retrieval-ranks">
+              {[92, 74, 58].map((width, index) => (
+                <span key={width} style={{ '--rank-width': `${width}%` }}>
+                  <b>{index + 1}</b>
+                  <i />
+                </span>
+              ))}
+            </div>
+            <i className="retrieval-connector" />
           </div>
         )}
 
@@ -134,7 +158,7 @@ function ProjectPreview({ type }) {
           </div>
         )}
 
-        {type !== 'payment' && type !== 'agent' && type !== 'contract' && (
+        {type !== 'payment' && type !== 'agent' && type !== 'contract' && type !== 'retrieval' && (
           <span className="preview-index">{type.slice(0, 2).toUpperCase()}</span>
         )}
       </div>
