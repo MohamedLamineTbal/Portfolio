@@ -1,6 +1,6 @@
 export const portfolioData = {
   name: 'Mohamed Lamine Tbal',
-  title: 'AI Software Engineer',
+  title: 'Software Engineer',
   shortBio:
     'Working at the intersection of artificial intelligence and software engineering.',
   location: 'Morocco',
@@ -40,7 +40,7 @@ export const portfolioData = {
       status: 'In Progress',
     },
     {
-      title: 'ERP AI Operations Agent',
+      title: 'Ledgerly',
       year: '2026',
       description:
         'A safety-first AI agent that lets teams query ERP data in natural language and carry out controlled business operations with validated tools and human approval.',
@@ -49,7 +49,7 @@ export const portfolioData = {
       preview: 'agent',
       link: {
         label: 'GitHub',
-        url: 'https://github.com/MohamedLamineTbal/AI-ERP-Operations-Agent',
+        url: 'https://github.com/MohamedLamineTbal/Ledgerly',
       },
     },
     {
