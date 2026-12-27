@@ -56,7 +56,7 @@ export const portfolioData = {
       title: 'Relay',
       year: '2026',
       description:
-        'A full-stack payment SaaS powered by Stripe, built for businesses to collect one-time payments, track every transaction, and recover gracefully from payment failures.',
+        'A full-stack payment app powered by Stripe, built for businesses to collect one-time payments, track every transaction, and recover gracefully from payment failures.',
       technologies: ['TypeScript', 'NestJS', 'PostgreSQL', 'Stripe'],
       accent: 'blue',
       preview: 'payment',
